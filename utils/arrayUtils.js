@@ -1632,3 +1632,10 @@ function maxVal(arr) {
 function minVal(arr) {
   return Math.min(...arr);
 }
+
+/**
+ * Returns min value in an array
+ */
+function minVal(arr) {
+  return Math.min(...arr);
+}
